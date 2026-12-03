@@ -309,7 +309,7 @@ p {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: scale-down;
-  border: 1px solid #b8aa96;
+  border: 2px solid #b8aa96;
 }
 
 .gallery img.expanded,
@@ -338,7 +338,7 @@ p {
   text-align: center;
   background: #f0e5d1;
   border: 1px dashed var(--tan);
-  font-family: "Courier New", monospace;
+  color: #685d65;
   font-size: 12px;
 }
 
