@@ -4,6 +4,12 @@ All notable changes to this website are documented here.
 
 ## 2026-12-03
 
+### Changed
+
+- Updated COTG polandballs
+
+## 2026-12-03
+
 ### Added
 
 - New picture of Vee
